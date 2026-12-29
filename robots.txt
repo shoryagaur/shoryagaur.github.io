@@ -1,9 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /admin
-Disallow: /api/
-Disallow: /checkout
-Disallow: /mock-pay
-Disallow: /success
 
-Sitemap: https://shoryagaur.github.io/sitemap.xml
+Sitemap: https://scarcityclock.github.io/sitemap.xml
